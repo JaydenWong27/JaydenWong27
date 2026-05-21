@@ -1,10 +1,10 @@
 # hi, i'm Jayden 
 
-> EE @ UWaterloo &nbsp;·&nbsp; firmware + RTL &nbsp;·&nbsp; making hardware do exactly what i tell it (eventually)
+> EE @ UWaterloo &nbsp;·&nbsp; firmware + RTL &nbsp;·&nbsp;
 
 i design hardware and write firmware. i've shipped FreeRTOS drivers, built a RISC-V CPU from scratch,
 and taped out a systolic array on an FPGA.
-currently searching for hardware/firmware co-ops where i can touch real silicon.
+currently searching for hardware/firmware co-ops where i can touch silicon.
 
 
 ---
