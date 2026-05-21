@@ -1,4 +1,4 @@
-# hi, i'm Jayden 👋
+# hi, i'm Jayden 
 
 > EE @ UWaterloo &nbsp;·&nbsp; firmware + RTL &nbsp;·&nbsp; making hardware do exactly what i tell it (eventually)
 
