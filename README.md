@@ -31,7 +31,7 @@ currently searching for hardware/firmware co-ops where i can touch silicon.
 ### // currently
 - RTL @ UWASIC (BVH traversal pipeline, AXI4-Lite peripheral subsystem, SPI/PWM peripherals)
 - embedded @ WARG (STM32 safety state machines, GPS, magnetometer drivers)
-- 1B term @ UWaterloo &nbsp;·&nbsp; open to Fall 2026 co-op conversations
+- 1B term @ UWaterloo &nbsp;·&nbsp; open to Summer 2027 co-op conversations
 
 ---
 
